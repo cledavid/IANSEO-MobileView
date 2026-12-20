@@ -1,0 +1,36 @@
+# Access code: specific to each server, never publish it
+pin.php
+Mobile/pin.php
+
+# Local copies of server data (database dumps and backups can contain personal data)
+*.sql
+*.sql.gz
+*.bak
+*.zip
+backup*/
+sauvegarde*/
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+*.crt
+.claude/settings.local.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and tools
+.vscode/
+.idea/
+*.code-workspace
+node_modules/
